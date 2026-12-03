@@ -320,7 +320,7 @@ Sumando todos los gastos, el viaje saldría por unos 1.111 €.
 
 Como mi presupuesto máximo es de 1.500 €, todavía tendría 389 € disponibles.
 
-Los precios del vuelo y del hotel son los que he encontrado en mi búsqueda. El resto de cantidades son estimaciones que he calculado para hacerme una idea de lo que podría gastar.
+Los precios del vuelo y del hotel son los que he encontrado en google,google maps etc... El resto de cantidades son estimaciones que he calculado para hacerme una idea de lo que podría gastar.
 
 <img width="138" height="119" alt="image" src="https://github.com/user-attachments/assets/5c0523b8-2f4c-4e9e-bb75-6af9cc71ed25" />
 
@@ -353,7 +353,7 @@ Esta es la planificación que he preparado:
 | 8 de agosto | Compras y preparación de la vuelta |
 | 9 de agosto | Regreso a Barcelona |
 
-He repartido las actividades para tener una planificación de todo el viaje. De todas formas, los planes podrían cambiar dependiendo del tiempo, el transporte o lo que me apetezca hacer en cada momento.
+He repartido las actividades para tener una planificación de todo el viaje. Igualmente, los planes podrían cambiar dependiendo del tiempo, el transporte o lo que me apetezca hacer en cada momento.
 
 <img width="816" height="444" alt="image" src="https://github.com/user-attachments/assets/62765d7f-64ca-4c1a-8ad7-d6406d15ee0d" />
 
@@ -372,7 +372,7 @@ De esta manera puedo hacerme una idea del desplazamiento que tendría que realiz
 
 Además, durante el viaje podría utilizar Maps para buscar cómo llegar a los diferentes sitios que quiero visitar.
 
-**Captura de la ruta:**
+
 
 <img width="757" height="573" alt="image" src="https://github.com/user-attachments/assets/c7180342-1946-401a-b894-b3171cb9ff0a" />
 
