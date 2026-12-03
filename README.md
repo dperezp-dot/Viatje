@@ -1,214 +1,307 @@
-# PROYECTO: CONFIGURACIÓN DE GMAIL Y ORGANIZACIÓN DE UN VIAJE A TENERIFE
-
-<img width="594" height="336" alt="imatge" src="https://github.com/user-attachments/assets/72fe3406-42e6-420d-af6b-0719c0f814e6" />
+# MI PROYECTO: GMAIL Y ORGANIZACIÓN DE UN VIAJE A TENERIFE
 
 ## 1. Introducción
 
-En este proyecto he trabajado con diferentes herramientas de Google para aprender a utilizarlas de una manera práctica. Durante las actividades he tenido que configurar mi cuenta de Gmail, organizar los correos electrónicos, hacer diferentes comprobaciones de seguridad y preparar un viaje utilizando varias aplicaciones.
+En este trabajo he hecho varias actividades con herramientas de Google. Primero he trabajado con Gmail para aprender a organizar los correos y configurar algunas de sus opciones.
 
-La idea principal del trabajo ha sido aprender a utilizar estas herramientas bien y entender para qué sirve cada una de ellas. No solamente he realizado las configuraciones, sino que también he comprobado que funcionan con diferentes pruebas.
+Después he preparado un viaje a Tenerife. He buscado un vuelo y un hotel, he calculado cuánto me podría gastar y he organizado las cosas que quiero visitar durante esos días.
 
-Además, he usado GitHub ( este) para guardar y presentar todo el trabajo realizado, incluyendo explicaciones y capturas de pantalla de el procesos.
+Para hacer todo esto he utilizado diferentes aplicaciones de Google. También he ido guardando capturas de pantalla para enseñar lo que he hecho en cada parte del trabajo.
 
+---
 
-## 2. Herramientas de Google utilizadas
+## 2. Herramientas que he utilizado
 
-Durante el proyecto he utilizado varias herramientas de Google. Cada una tiene una función diferente y me ha ayudado a completar una parte del trabajo.
+Estas son las aplicaciones que he utilizado durante el trabajo:
 
-Las principales herramientas que he utilizado son:
+- **Gmail:** para enviar y recibir correos y tenerlos organizados.
+- **Google Maps:** para buscar sitios y mirar rutas.
+- **Google Sheets:** para hacer el presupuesto.
+- **Google Calendar:** para organizar las actividades de cada día.
+- **Google Hotels:** para buscar y comparar hoteles.
 
-- **Gmail:** para enviar, recibir y organizar correos electrónicos.
+Cada aplicación me ha servido para una parte distinta del proyecto.
 
-- <img width="501" height="399" alt="imatge" src="https://github.com/user-attachments/assets/65a0f93a-a174-4a6b-bbaa-91d51d867279" />
+---
 
-- **Google Maps:** para consultar rutas y calcular desplazamientos.
+## 3. Organización de mi cuenta de Gmail
 
-- <img width="225" height="225" alt="imatge" src="https://github.com/user-attachments/assets/97d52a1c-c7ba-4154-935c-f0fe2cc1fb2a" />
+La primera parte del trabajo ha sido configurar Gmail. He probado diferentes opciones para tener los correos más ordenados y aprender a utilizar mejor la aplicación.
 
-- **Google Sheets:** para preparar y controlar el presupuesto del viaje.
+## 3.1. Creación de etiquetas
 
-- <img width="467" height="428" alt="imatge" src="https://github.com/user-attachments/assets/233a06e1-31d9-47dd-9e0f-f1a09c6c219c" />
+Lo primero que he hecho ha sido crear varias etiquetas para separar los correos según el tipo de mensaje.
 
-- **Google Calendar:** para organizar las actividades y los días del viaje.
-  
-- <img width="447" height="447" alt="imatge" src="https://github.com/user-attachments/assets/7506cc13-2b1a-4f04-9c89-3d75460b959f" />
+Por ejemplo, puedo tener una etiqueta para los correos del instituto, otra para publicidad y otras para profesores, promociones o mensajes del viaje.
 
-- **Google Hotels:** para buscar hoteles, comparar precios y consultar valoraciones.
-- 
-- <img width="200" height="200" alt="imatge" src="https://github.com/user-attachments/assets/8827a165-1324-4eb4-ae05-9b96d74a4b45" />
+También he cambiado los colores para poder distinguirlas mejor.
 
+Así es más fácil encontrar cada correo sin tener que buscarlo entre todos los mensajes de la bandeja de entrada.
 
-Estas herramientas me han ayudado organizar toda la información desde otras aplicaciones y tener el viaje preparado de una forma más clara.
+**Captura de mis etiquetas:**
 
+![Etiquetas de Gmail](imagenes/etiquetas.png)
 
-## 3. Configuración y organización de Gmail
+## 3.2. Creación de filtros
 
-En esta parte del proyecto he trabajado con Gmail. El objetivo de esto ha sido aprender a organizar mejor los mensajes y configurar diferentes opciones para facilitar el uso del correo electrónico.
+Después he creado cinco filtros en Gmail.
 
-### 3.1. Creación de etiquetas
+Los filtros sirven para organizar los correos automáticamente según algunas condiciones. Por ejemplo, se pueden configurar para que tengan en cuenta quién envía el mensaje o qué palabras aparecen en el asunto.
 
-Primero he creado diferentes etiquetas dentro de Gmail para clasificar los correos electrónicos según su contenido.
+He creado estos filtros para que Gmail pueda organizar algunos mensajes por mí y no tener que hacerlo todo manualmente.
 
-Las etiquetas  separan los mensajes por categorías para encontrarlos más fácil. También le he puesto colores para poder identificarlas .
+**Captura de los cinco filtros:**
 
-De esta manera, puedo tener los correos mejor organizados y evitar que todos los mensajes estén mezclados en la bandeja de entrada.
+![Filtros de Gmail](imagenes/filtros.png)
 
-<img width="232" height="252" alt="imatge" src="https://github.com/user-attachments/assets/9067312c-e045-4ebb-9b42-f7129212482b" />
- Aqui una foto de las etiquetas en gmail.
+## 3.3. Respuesta automática
 
-![Etiquetas de Gmail](nombre-de-tu-foto.png)
+Otra de las opciones que he configurado ha sido la respuesta automática.
 
-### 3.2. Creación de filtros
+Sirve para que Gmail envíe un mensaje cuando alguien me escribe, sin tener que contestar yo en ese momento.
 
-Después he creado cinco filtros en  el Gmail.
+He preparado un mensaje sencillo para avisar de que he recibido el correo y que responderé cuando pueda.
 
-Los filtros sirven para aplicar algunas cosas automáticamente cuando recibo un correo que cumple una serie de condiciciones las cuales son,Por ejemplo, puedo organizar mensajes según palabras que aparecen en el asunto o con otras características del correo.
+Una vez activada la opción, he hecho una prueba para comprobar que funcionaba.
 
-Estos filtros ayudan para ahorrar tiempo y conseguir que los mensajes estén mejor clasificados sin tener que hacerlo todo manualmente.
-
-<img width="1818" height="997" alt="imatge" src="https://github.com/user-attachments/assets/094fa923-fd7f-4e63-8723-bc3bb2d22b87" />
-
-Aqui la imagen de todos los filtros configurados
-
-### 3.3. Configuración de la respuesta automática
-
-También he configurado una respuesta automática en mi cuenta escolar.
-
-Esta opción permite que Gmail envíe un mensaje automáticamente a las personas que me escriben cuando tengo activada esta función.
-
-He utilizado un mensaje sencillo para informar de que he recibido el correo y que responderé cuando pueda.
-
-Una vez configurada, he comprobado que la respuesta automática funciona correctamente.
-
-<img width="1818" height="997" alt="imatge" src="https://github.com/user-attachments/assets/2d2cef28-e802-4cbf-a884-da3e348fd9e6" />
-Aqui como podemos ver tenemos la captura la cual se puede ver que la configuracion de la respuesta automatica esta puesta.
+**Captura de la respuesta automática:**
 
 ![Respuesta automática](imagenes/respuesta-automatica.png)
 
+---
 
-## 4. Configuración IMAP y comprobación del correo electrónico
+## 4. Configuración IMAP y prueba entre dos cuentas
 
-En este apartado he trabajado con la configuración IMAP de Gmail.
+En esta parte he trabajado con IMAP. Esta opción permite consultar los correos desde diferentes dispositivos y mantenerlos sincronizados.
 
-IMAP es un protocolo que permite consultar y gestionar los correos electrónicos desde diferentes dispositivos, manteniendo los mensajes sincronizados con el servidor.
+Primero he entrado en los ajustes de Gmail y he buscado la configuración IMAP.
 
-He entrado en la configuración de Gmail para localizar y comprobar esta opción.
+Después he probado el envío de correos entre mi cuenta personal y la cuenta del instituto. He seguido estos pasos:
 
-Después he realizado una prueba práctica utilizando dos cuentas de correo electrónico diferentes.
+1. He entrado en mi cuenta personal.
+2. He enviado un correo a mi cuenta escolar.
+3. He abierto la cuenta escolar y he comprobado que había llegado.
+4. He contestado al mensaje desde la cuenta escolar.
+5. He vuelto a mi cuenta personal para comprobar que había recibido la respuesta.
 
-El proceso que he seguido ha sido el siguiente:
+Al hacer esta prueba he comprobado que podía enviar y recibir correos entre las dos cuentas correctamente.
 
-1. He abierto mi cuenta personal de Gmail.
-2. He enviado un correo electrónico a mi cuenta escolar.
-3. He entrado en la cuenta escolar y he comprobado que el mensaje había llegado.
-4. He respondido al correo desde la cuenta escolar.
-5. Finalmente, he vuelto a la cuenta personal para comprobar que había recibido la respuesta.
-
-**Resultado:** he podido enviar y recibir mensajes entre las dos cuentas correctamente.
-
-**Captura de pantalla de la configuración IMAP:**
+**Captura de la configuración IMAP:**
 
 ![Configuración IMAP](imagenes/imap.png)
 
-**Captura de pantalla de los correos enviados y recibidos:**
+**Captura de los correos entre las dos cuentas:**
 
 ![Prueba de correos](imagenes/prueba-correos.png)
 
+---
 
-## 5. Comprobación de seguridad: SPF, DKIM y DMARC
+## 5. Comprobación de SPF, DKIM y DMARC
 
-En esta parte he comprobado diferentes sistemas relacionados con la seguridad y autenticación del correo electrónico.
+También he comprobado la seguridad de uno de los correos que había recibido.
 
-Para realizarlo he abierto uno de los correos recibidos y he utilizado la opción «Mostrar original» de Gmail.
+Para hacerlo he abierto el mensaje y he pulsado en la opción «Mostrar original». Allí aparece información sobre diferentes comprobaciones de seguridad.
 
-Esta opción permite consultar información técnica del mensaje y comprobar los resultados de diferentes mecanismos de autenticación.
+He revisado estos tres apartados:
 
-Los tres elementos que he comprobado son:
+- **SPF:** comprueba si el servidor que ha enviado el correo está autorizado.
+- **DKIM:** sirve para comprobar la firma digital del mensaje.
+- **DMARC:** comprueba si el correo cumple las reglas de seguridad del dominio.
 
-- **SPF:** permite comprobar si el servidor que envía el correo está autorizado para hacerlo en nombre de un dominio.
-- **DKIM:** utiliza una firma digital para ayudar a verificar que el mensaje procede del dominio indicado y que no ha sido modificado durante el envío.
-- **DMARC:** establece cómo debe actuar el servidor receptor cuando un mensaje no supera determinadas comprobaciones de autenticación.
+En mi caso, los tres aparecían como PASS, así que el correo había superado las comprobaciones.
 
-Después de abrir la información del mensaje, he comprobado que los tres resultados aparecían como PASS.
-
-Esto significa que las comprobaciones de SPF, DKIM y DMARC han sido satisfactorias en el correo que he analizado.
-
-**Captura de pantalla de la comprobación:**
+**Captura de los resultados:**
 
 ![SPF DKIM DMARC](imagenes/seguridad-correo.png)
 
+---
 
-## 6. Organización de un viaje a Tenerife
+## 6. Preparación de mi viaje a Tenerife
 
-Después de terminar la parte relacionada con Gmail, he empezado a organizar un viaje utilizando diferentes herramientas de Google.
+Cuando terminé la parte de Gmail, empecé a organizar un viaje a Tenerife.
 
-He elegido Tenerife como destino y he preparado el viaje teniendo en cuenta las fechas, el alojamiento, el transporte, las actividades y el dinero disponible.
+He escogido Tenerife porque tiene bastantes lugares para visitar, como playas, ciudades y espacios naturales. La idea es pasar 13 días allí y aprovechar el tiempo para conocer diferentes partes de la isla.
 
-El objetivo ha sido organizar todos los aspectos del viaje sin superar un presupuesto máximo de 1.500 €.
+## 6.1. Datos generales del viaje
 
-### 6.1. Datos generales del viaje
+Estos son los datos que he elegido para el viaje:
 
-Estos son los datos principales del viaje que he preparado:
-
-- **Origen:** Barcelona.
+- **Lugar de salida:** Barcelona.
 - **Destino:** Tenerife.
-- **Fecha de salida:** 28 de julio de 2027.
-- **Fecha de regreso:** 9 de agosto de 2027.
+- **Fecha de ida:** 28 de julio de 2027.
+- **Fecha de vuelta:** 9 de agosto de 2027.
 - **Duración:** 13 días.
 - **Número de viajeros:** 1 persona.
 
-He elegido estas fechas para poder organizar diferentes actividades durante las vacaciones y distribuir los gastos de una manera equilibrada.
+## 6.2. Búsqueda del vuelo
 
-### 6.2. Búsqueda del vuelo
+Para empezar he buscado vuelos desde Barcelona hasta Tenerife.
 
-Para encontrar el vuelo he buscado diferentes opciones de viaje desde Barcelona hasta Tenerife.
+Después de comparar algunas opciones, he encontrado un vuelo de ida y vuelta por 171 €.
 
-Finalmente, he seleccionado una opción cuyo precio de ida y vuelta es de 171 €.
+He apuntado este precio para incluirlo en el presupuesto y tener claro cuánto cuesta el transporte de ida y vuelta.
 
-He tenido en cuenta el precio del vuelo para poder incluirlo posteriormente en el presupuesto general del viaje.
+- **Precio del vuelo:** 171 €.
 
-**Precio del vuelo: 171 €.**
+## 6.3. Elección del hotel
 
-### 6.3. Búsqueda del hotel con Google Hotels
+Para encontrar alojamiento he utilizado Google Hotels. He mirado diferentes opciones y he tenido en cuenta el precio, la ubicación y las valoraciones.
 
-Para encontrar alojamiento he utilizado Google Hotels.
+Al final me he quedado con el **Hotel Taro Santa Cruz**, que está en Santa Cruz de Tenerife.
 
-He buscado hoteles en Tenerife teniendo en cuenta las fechas del viaje y una persona como viajera.
+En la búsqueda que he realizado aparecía con una valoración de 4,9 estrellas y un precio de 211 € para la estancia.
 
-He comparado diferentes opciones y he seleccionado un alojamiento con una valoración de 4,9 estrellas y un precio total de 211 € para las fechas indicadas.
+Lo he elegido porque está en Santa Cruz y me parece una buena ubicación para organizar las visitas por la isla.
 
-Esta búsqueda me ha permitido comparar precios y valoraciones antes de elegir una opción.
+- **Nombre:** Hotel Taro Santa Cruz.
+- **Ubicación:** Santa Cruz de Tenerife.
+- **Precio indicado:** 211 €.
+- **Valoración consultada:** 4,9 estrellas.
 
-**Precio del alojamiento: 211 €.**
+**Captura del hotel elegido:**
 
-**Captura de pantalla del hotel seleccionado:**
+![Hotel Taro Santa Cruz](imagenes/hotel.png)
 
-![Hotel seleccionado](imagenes/hotel.png)
+---
 
+## 7. Lugares que quiero visitar durante el viaje
 
+He buscado varios lugares de Tenerife que me gustaría conocer. He repartido las visitas entre los diferentes días para no tener que hacerlo todo de golpe.
 
-## 7. Elaboración del presupuesto con Google Sheets
+### 7.1. Santa Cruz de Tenerife
 
-Una vez que he encontrado el vuelo y el alojamiento, he preparado una hoja de cálculo utilizando Google Sheets.
+Uno de los primeros sitios que quiero conocer es Santa Cruz, ya que es donde está el hotel.
 
-La finalidad de esta hoja es tener todos los gastos organizados y comprobar cuánto dinero necesitaría aproximadamente para realizar el viaje.
+Me gustaría pasear por el centro, conocer algunas plazas y visitar lugares como el Auditorio de Tenerife y el Parque García Sanabria.
 
-He separado el presupuesto en diferentes categorías para que sea más fácil entender en qué se gastaría el dinero.
+### 7.2. Playa de Las Teresitas
+
+También quiero ir a la playa de Las Teresitas.
+
+La idea es pasar allí unas horas, bañarme y disfrutar un poco de la playa durante las vacaciones.
+
+### 7.3. San Cristóbal de La Laguna
+
+Otro sitio que tengo pensado visitar es La Laguna.
+
+Quiero recorrer el centro, ver sus calles antiguas y conocer algunos de sus edificios históricos.
+
+### 7.4. Parque Nacional del Teide
+
+También quiero dedicar un día a visitar el Parque Nacional del Teide.
+
+Me interesa conocer sus paisajes volcánicos y ver uno de los lugares más conocidos de la isla.
+
+### 7.5. Puerto de la Cruz
+
+He añadido Puerto de la Cruz porque es otra zona que me gustaría conocer.
+
+Mi idea es pasear por la ciudad, visitar la costa y pasar parte del día por allí.
+
+### 7.6. Loro Parque
+
+Otro de los planes es visitar Loro Parque.
+
+He reservado un día para ir al parque y conocer sus diferentes espacios.
+
+### 7.7. Los Gigantes
+
+También quiero visitar Los Gigantes para ver sus grandes acantilados y las vistas del océano.
+
+Es uno de los paisajes que más me gustaría conocer durante el viaje.
+
+### 7.8. Días libres y otras actividades
+
+No he llenado todos los días de visitas. También he dejado tiempo libre para descansar, ir a la playa, hacer compras o decidir alguna actividad sobre la marcha.
+
+Así no tengo que estar siguiendo un horario todo el rato y puedo cambiar los planes si hace falta.
+
+---
+
+## 8. Presupuesto del viaje con Google Sheets
+
+Para controlar los gastos he preparado una hoja de cálculo con Google Sheets.
+
+He separado el dinero en diferentes apartados para calcular cuánto podría costarme el viaje. Mi presupuesto máximo es de 1.500 €, así que he intentado que el total no pase de esa cantidad.
 
 | Concepto | Precio |
 |---|---:|
-| Vuelo | 171 € |
-| Hotel | 211 € |
+| Vuelo de ida y vuelta | 171 € |
+| Hotel Taro Santa Cruz | 211 € |
 | Comida | 300 € |
 | Transporte | 200 € |
 | Actividades | 150 € |
 | Otros gastos | 79 € |
 | **TOTAL** | **1.111 €** |
 
-El presupuesto máximo establecido era de 1.500 €.
+Sumando todos los gastos, el viaje saldría por unos 1.111 €.
 
-Después de sumar todos los gastos, el resultado es de 1.111 €. Por lo tanto, todavía quedarían 389 € disponibles.
+Como mi presupuesto máximo es de 1.500 €, todavía tendría 389 € disponibles.
 
-He intentado repartir el dinero entre las diferentes necesidades del viaje para tener una previsión de los gastos y evitar superar el límite establecido.
+Los precios del vuelo y del hotel son los que he encontrado en mi búsqueda. El resto de cantidades son estimaciones que he calculado para hacerme una idea de lo que podría gastar.
 
-Hay que tener en cuenta
+**Captura de mi presupuesto en Google Sheets:**
+
+![Presupuesto del viaje](imagenes/presupuesto.png)
+
+---
+
+## 9. Organización de los días con Google Calendar
+
+Para organizar las actividades he utilizado Google Calendar.
+
+He creado los eventos de los 13 días del viaje para saber qué tengo pensado hacer en cada fecha.
+
+Esta es la planificación que he preparado:
+
+| Fecha | Actividad |
+|---|---|
+| 28 de julio | Llegada a Tenerife y entrada al hotel |
+| 29 de julio | Visita a Santa Cruz de Tenerife |
+| 30 de julio | Playa de Las Teresitas |
+| 31 de julio | Visita a San Cristóbal de La Laguna |
+| 1 de agosto | Excursión al Parque Nacional del Teide |
+| 2 de agosto | Día de playa y descanso |
+| 3 de agosto | Visita a Puerto de la Cruz |
+| 4 de agosto | Visita a Loro Parque |
+| 5 de agosto | Día libre |
+| 6 de agosto | Visita a Los Gigantes |
+| 7 de agosto | Excursión por la isla |
+| 8 de agosto | Compras y preparación de la vuelta |
+| 9 de agosto | Regreso a Barcelona |
+
+He repartido las actividades para tener una planificación de todo el viaje. De todas formas, los planes podrían cambiar dependiendo del tiempo, el transporte o lo que me apetezca hacer en cada momento.
+
+**Captura de mi calendario:**
+
+![Calendario del viaje](imagenes/calendario.png)
+
+---
+
+## 10. Rutas con Google Maps
+
+También he utilizado Google Maps para mirar cómo llegar desde el aeropuerto hasta la zona donde está el hotel.
+
+He buscado la ruta desde el aeropuerto de Tenerife Sur hasta Santa Cruz de Tenerife.
+
+De esta manera puedo hacerme una idea del desplazamiento que tendría que realizar al llegar a la isla.
+
+Además, durante el viaje podría utilizar Maps para buscar cómo llegar a los diferentes sitios que quiero visitar.
+
+**Captura de la ruta:**
+
+![Ruta de Google Maps](imagenes/ruta-maps.png)
+
+---
+
+## 11. Conclusión
+
+Con este trabajo he podido practicar con varias herramientas de Google y conocer opciones que antes no había utilizado tanto.
+
+En la parte de Gmail he creado etiquetas y filtros, he activado la respuesta automática y he comprobado que puedo enviar y recibir mensajes entre dos cuentas. También he revisado los resultados de SPF, DKIM y DMARC.
+
+En la segunda parte he preparado un viaje a Tenerife. He buscado un vuelo, elegido un hotel, calculado los gastos y organizado las actividades que quiero hacer durante los 13 días.
+
+Una de las cosas que me ha parecido más útil es poder utilizar distintas aplicaciones para organizar un mismo proyecto. Con Google Calendar puedo tener las fechas controladas, con Sheets puedo revisar el presupuesto y con Maps puedo consultar las rutas.
+
+En general, me ha servido para practicar con herramientas que también puedo utilizar en otras situaciones, no solamente para este trabajo.
