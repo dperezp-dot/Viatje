@@ -269,9 +269,13 @@ Mi idea es pasear por la ciudad, conocer la zona de la costa y pasar parte del d
 Otro de los planes es visitar Loro Parque, que está en Puerto de la Cruz.
 
 Como está en la misma zona, puedo aprovechar el desplazamiento del día que visite Puerto de la Cruz. Desde Santa Cruz tardaría aproximadamente entre 35 y 45 minutos en coche.
+
 Me encantan los animales ! (por eso voy claramente)
-He reservado un día para conocer el parque y sus diferentes espacios.
+
+Y por eso reservado un día para conocer el parque y sus diferentes lugares.
+
 <img width="515" height="388" alt="image" src="https://github.com/user-attachments/assets/66589e46-8e6f-4275-91c1-986820207c7b" />
+
 <img width="638" height="480" alt="image" src="https://github.com/user-attachments/assets/70b60112-baeb-43f1-a1ba-38cf5e84c768" />
 
 
